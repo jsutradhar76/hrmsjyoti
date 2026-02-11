@@ -4,7 +4,7 @@ A lightweight, full-stack Human Resource Management System built with Next.js. I
 
 ## Live Demo
 
-**Live Application URL:** _[Add your deployed Vercel URL here]_
+**Live Application URL:** https://hrmsjyoti.vercel.app/
 
 ## Tech Stack
 
